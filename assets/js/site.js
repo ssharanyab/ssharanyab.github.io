@@ -78,3 +78,16 @@ form.addEventListener('submit', async (event) => {
 
 fill('repos', 'data/github.json', repo, 'See GitHub below.', 'p');
 fill('posts', 'data/medium.json', post, 'See Medium below.', 'li');
+
+// ---------- footer email: copy the address ----------
+const emailLink = document.getElementById('email');
+emailLink.addEventListener('click', async (event) => {
+  event.preventDefault();
+  try {
+    await navigator.clipboard.writeText(EMAIL);
+    emailLink.textContent = 'Email copied ✓';
+    setTimeout(() => { emailLink.textContent = 'Email'; }, 2500);
+  } catch {
+    emailLink.textContent = EMAIL; // copying blocked: show it so it can be selected
+  }
+});
