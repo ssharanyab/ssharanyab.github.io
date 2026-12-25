@@ -29,23 +29,16 @@ mark { background: none; color: var(--orange); text-decoration: underline 2px da
   linear-gradient(var(--line) 0 0) 0 100% / 22px 2px, linear-gradient(var(--line) 0 0) 0 100% / 2px 22px,
   linear-gradient(var(--line) 0 0) 100% 100% / 22px 2px, linear-gradient(var(--line) 0 0) 100% 100% / 2px 22px;
   background-repeat: no-repeat; }
-#stage { aspect-ratio: 608 / 420; border: 1px dashed #cfe4ff80; background: radial-gradient(circle, transparent 0 34%, #cfe4ff33 34.3% 34.8%, transparent 35% 46%, #cfe4ff22 46.3% 46.8%, transparent 47%); }
+#stage { aspect-ratio: 1; border: 1px dashed #cfe4ff80; background: radial-gradient(circle, transparent 0 34%, #cfe4ff33 34.3% 34.8%, transparent 35% 46%, #cfe4ff22 46.3% 46.8%, transparent 47%); }
 #stage svg { display: block; width: 100%; height: 100%; touch-action: manipulation; }
 #bubble { position: absolute; right: -8px; top: 24px; z-index: 2; max-width: 190px; padding: 8px 14px; background: var(--ink); color: var(--paper); font-size: .9rem; opacity: 0; pointer-events: none; transition: opacity .25s; }
 #bubble.show { opacity: 1; }
 #hello { background: none; border: 0; cursor: pointer; }
 #avatar { cursor: pointer; }
 .layer { transition: transform .18s ease-out; }
-.eye, .brows path { transition: transform .12s ease-out; }
-.smile { transform-origin: 265px 196px; transition: transform .2s; }
-.happy .smile { transform: scale(1.12, 1.08); }
-.brows path { transform: translateY(-4px); }
-.happy .brows path { transform: translateY(-8px); }
-.curious .browR { transform: translateY(-9px); }
-.happy { animation: hop .45s ease-out 2; }
-.blink .eye, .wink .eyeR { transform: scaleY(.08); }
+.lid { opacity: 0; }
+.blink .lid, .wink .lidR { opacity: 1; }
 .bot { animation: float 3.6s ease-in-out infinite; }
-@keyframes hop { 40% { transform: translateY(-14px); } }
 @keyframes float { 50% { transform: translateY(-14px); } }
 
 section { padding-top: 72px; }
@@ -110,3 +103,9 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; pad
 @media (max-width: 760px) { .keys { justify-content: flex-start; } }
 /* contact form as a robot console */
 /* simple contact form */
+#card { transition: transform .25s ease-in; transform-origin: 512px 512px; }
+.turn #card { transform: scaleX(0); }
+#real { opacity: 0; }
+.real #real { opacity: 1; }
+.real #portrait, .real #portrait ~ :not(#real) { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { #card { transition: none; } }

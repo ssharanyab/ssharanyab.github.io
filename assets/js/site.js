@@ -1,6 +1,6 @@
 // Paste your Web3Forms access key here (free at https://web3forms.com).
-// While it is empty, the form opens the visitor's email app instead.
-const FORM_KEY = '';
+// The key is meant to be public. If it is emptied, the form opens the visitor's email app instead.
+const FORM_KEY = 'e78b2e5b-8954-4eb4-bd46-f4bdb38b086a';
 const EMAIL = 'ssharanyab@gmail.com';
 
 const el = (tag, text, className) => {
