@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Building DiyaOnHand: Bringing a 3D Diya to Your Palm Without an AR SDK",
+    "url": "https://medium.com/antaeus-ar/building-diyaonhand-bringing-a-3d-diya-to-your-palm-without-an-ar-sdk-1601e22c8bc7",
+    "date": "2026-11-10T07:03:03+00:00",
+    "summary": "Augmented reality experiences often rely on frameworks such as ARCore, ARKit, or Unity. But what happens when you want to build a small AR-like experience from…"
+  },
+  {
+    "title": "Beyond HTTPS: What Mobile Engineers Need to Know About Certificate Pinning",
+    "url": "https://ssharanyab.medium.com/beyond-https-what-mobile-engineers-need-to-know-about-certificate-pinning-fb168f7b137a",
+    "date": "2026-10-29T16:41:21+00:00",
+    "summary": "Imagine you are reviewing a mobile application’s security report. One finding stands out: You open the application, sign in, and navigate through a few…"
+  },
+  {
+    "title": "Beyond Route Finding: Building an Adaptive AI Commute Agent for Bengaluru",
+    "url": "https://ssharanyab.medium.com/beyond-route-finding-building-an-adaptive-ai-commute-agent-for-bengaluru-107b203b98c3",
+    "date": "2026-09-10T17:47:46+00:00",
+    "summary": "Urban mobility is usually treated as a route-finding problem. You enter a source and destination, choose a preference, and receive a route. But real commuting…"
+  }
+]

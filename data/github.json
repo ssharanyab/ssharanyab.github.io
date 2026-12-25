@@ -1,0 +1,14 @@
+[
+  {
+    "name": "persona-tts",
+    "url": "https://github.com/ssharanyab/persona-tts",
+    "description": "PersonaTTS is a personalized neural text-to-speech system that learns a user’s vocal persona from a short speech sample and generates natural speech for arbitrary input text.",
+    "language": "Python"
+  },
+  {
+    "name": "commute-agent",
+    "url": "https://github.com/ssharanyab/commute-agent",
+    "description": "Commute Agent is an adaptive AI agent that composes personalized multimodal journeys instead of simply finding a single route. Built for Bengaluru, it combines walking, BMTC, BMRCL Metro, auto-rick…",
+    "language": "Dart"
+  }
+]
