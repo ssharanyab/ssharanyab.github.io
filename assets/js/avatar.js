@@ -51,6 +51,7 @@ avatar.addEventListener('pointerleave', () => avatar.classList.remove('curious')
 
 // a click on the portrait swaps between the cartoon and the real photo
 let flipping = false;
+let hideBubble;
 function swap() {
   if (flipping) return;
   flipping = true;
@@ -61,6 +62,8 @@ function swap() {
     bubble.textContent = real ? 'Ta-da! Human, no filters.' : 'Phew. Back to being drawn.';
     document.getElementById('hello').textContent = real ? 'too real! bring back cartoon me 🎨' : 'press to meet the human 👀';
     bubble.classList.add('show');
+    clearTimeout(hideBubble);
+    hideBubble = setTimeout(() => bubble.classList.remove('show'), 1000);
     flipping = false;
   }, calm ? 0 : 250);
 }
