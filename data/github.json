@@ -1,5 +1,11 @@
 [
   {
+    "name": "fashion-recsys",
+    "url": "https://github.com/ssharanyab/fashion-recsys",
+    "description": "Personalized Fashion Recommendations",
+    "language": "Jupyter Notebook"
+  },
+  {
     "name": "persona-tts",
     "url": "https://github.com/ssharanyab/persona-tts",
     "description": "PersonaTTS is a personalized neural text-to-speech system that learns a user’s vocal persona from a short speech sample and generates natural speech for arbitrary input text.",
