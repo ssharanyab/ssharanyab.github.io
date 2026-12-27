@@ -1,15 +1,21 @@
 [
   {
-    "name": "fashion-recsys",
-    "url": "https://github.com/ssharanyab/fashion-recsys",
-    "description": "Personalized Fashion Recommendations",
-    "language": "Jupyter Notebook"
-  },
-  {
     "name": "persona-tts",
     "url": "https://github.com/ssharanyab/persona-tts",
     "description": "PersonaTTS is a personalized neural text-to-speech system that learns a user’s vocal persona from a short speech sample and generates natural speech for arbitrary input text.",
     "language": "Python"
+  },
+  {
+    "name": "civic-signal-ai",
+    "url": "https://github.com/ssharanyab/civic-signal-ai",
+    "description": "Multi-agent AI that turns a civic complaint into a ready-to-send draft for the right Bengaluru authority, using contacts checked against official sites. Built with Google ADK, Gemini, FastAPI and F…",
+    "language": "Python"
+  },
+  {
+    "name": "fashion-recsys",
+    "url": "https://github.com/ssharanyab/fashion-recsys",
+    "description": "Two-stage fashion recommender on H&M's 31.8M transactions: candidate generation plus a LightGBM LambdaRank ranker, evaluated on a time-based split (MAP@12 0.034 vs 0.009 popularity baseline).",
+    "language": "Jupyter Notebook"
   },
   {
     "name": "commute-agent",
